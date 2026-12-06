@@ -1,0 +1,29 @@
+{
+  "slug": "nuvemshop-fiscal-splitter-kit-margin-auditor",
+  "name": "Nuvemshop Fiscal-Splitter & Kit-Margin Auditor",
+  "platform": "nuvemshop",
+  "niche": "Nuvemshop App Store • B2B/D2C Tax & Margin Optimization",
+  "pitch_summary": "Automates the fiscal rateio (pro-rata) of bundled products to ensure correct tax calculation per SKU while enforcing minimum margin floors on dynamic B2B wholesale discounts.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "calculate_bundle_fiscal_split",
+    "validate_wholesale_margin_floor",
+    "sync_tax_adjusted_price"
+  ],
+  "sample_payload": {
+    "order_id": 98765432,
+    "bundle_id": "KIT-001-VERAO",
+    "wholesale_discount_pct": 15.5,
+    "tax_regime": "simples_nacional",
+    "enforce_margin_floor": true,
+    "min_allowed_margin_pct": 12.0,
+    "cnpj_validator_enabled": true
+  },
+  "scopes": [
+    "read_products",
+    "write_products",
+    "read_orders",
+    "write_orders"
+  ],
+  "payment_url": "https://buy.stripe.com/3cI5kFaoh2hQ1lO6g39N00F"
+}
